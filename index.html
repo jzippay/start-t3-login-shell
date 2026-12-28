@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>START T3 dashboard sign in</title>
 <style>body{margin:0;font:16px system-ui,sans-serif;background:#f3f5f6;color:#172029}main{max-width:28rem;margin:10vh auto;padding:2rem;background:white;border:1px solid #d2d9dc;border-radius:12px}h1{font-size:1.6rem}label{display:block;font-weight:600;margin:1.5rem 0 .5rem}input,button{box-sizing:border-box;width:100%;font:inherit;padding:.8rem;border-radius:6px}input{border:1px solid #68757c}button{margin-top:1rem;border:0;background:#164b3c;color:white;font-weight:700;cursor:pointer}button:focus-visible,input:focus-visible{outline:3px solid #d89900;outline-offset:2px}#status{min-height:3em}</style></head>
 <body><main><h1>START T3 dashboard</h1><p>Sign in with your team email. We will send you a sign-in link.</p><form id="login"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" required><button type="submit">Send sign-in link</button></form><p id="status" role="status" aria-live="polite"></p></main>
-<script>
+<script type=module>
 const base = "https://kkzyonpfuytwdostcygc.supabase.co", key = "sb_publishable_H1T06VeSvAdP8keUXha3zA_IvgdK0Qf";
 const status = document.getElementById('status');
 const params = new URLSearchParams(location.hash.slice(1));
